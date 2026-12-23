@@ -1,0 +1,11 @@
+issue,rows_before,rows_affected,rows_after,fix
+Raw dataset,340249,0,340249,Original dataset preserved
+Exact duplicates,340249,1133,339116,Removed identical records
+Test orders,339116,911,338205,Excluded internal test transactions
+City spellings,338205,102007,338205,Standardised city aliases into four cities
+UTC timestamps,338205,101790,338205,Converted legacy UTC timestamps to IST
+Logical duplicates,338205,2558,335647,Validated business attributes and deduplicated using order_id and status
+Refund rows,335647,10005,325642,Separated negative refund rows and linked them to original order IDs
+Cancelled orders,325642,8661,316981,Excluded cancelled transactions
+Refund reconciliation,316981,10005,316981,Attached refund amounts without increasing the delivered order count
+Missing promo codes,316981,259991,316981,Represented missing promo codes as NO_PROMO

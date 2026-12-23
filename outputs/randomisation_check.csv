@@ -1,0 +1,2 @@
+total_assigned,control_users,treatment_users,expected_per_group,chi_square,p_value,sample_ratio_mismatch
+42000,20902,21098,21000.0,0.9146666666666666,0.33887923920748797,False

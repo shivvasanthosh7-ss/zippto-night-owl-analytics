@@ -1,0 +1,2 @@
+raw_rows,raw_utc_rows,raw_test_rows,raw_refund_rows,raw_cancelled_rows,exact_duplicates_removed,logical_duplicates_removed,duplicate_rows_removed,test_rows_removed,city_variants_before,city_variants_after,city_rows_corrected,utc_rows_corrected,refund_rows_separated,cancelled_rows_removed,cleaned_delivered_orders,unmatched_refund_ids
+340249,102224,917,10128,8793,1133,2558,3691,911,13,4,102007,101790,10005,8661,316981,0
